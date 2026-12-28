@@ -9,4 +9,4 @@ async function startApp() {
   app.useGlobalPipes(new ValidationPipe({ whitelist: true, transform: true }));
   await app.listen(Number(process.env.PORT ?? 3000));
 }
-startApp();
+void startApp();
