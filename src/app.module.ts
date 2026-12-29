@@ -1,3 +1,4 @@
+import { UploadsModule } from './uploads/updloads.module.js';
 import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { MongooseModule } from '@nestjs/mongoose';
@@ -18,7 +19,8 @@ import { StoriesModule } from './stories/stories.module.js';
     AuthModule,
     UsersModule,
     ChatsModule,
-    StoriesModule
+    StoriesModule,
+    UploadsModule
   ],
 })
 export class AppModule {}
